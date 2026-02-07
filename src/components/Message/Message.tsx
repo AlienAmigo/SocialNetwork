@@ -15,6 +15,6 @@ export const Message: React.FC<IMessageProps> = (props) => {
   const theme = useTheme();
 
   return (
-    <Box sx={{borderWidth: 1, borderColor: theme.color.primary}}>{text}</Box>
+    <Box sx={{borderWidth: 1, borderColor: theme.palette.primary.contrastText, borderRadius: theme.shape.borderRadius}}>{text}</Box>
   );
 }
